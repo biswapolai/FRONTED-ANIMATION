@@ -1,0 +1,32 @@
+body{
+    padding: 30px;
+    background-color: #000;
+    perspective: 200px;
+}
+
+img{
+    height: 200px;
+    transform: rotatey(20deg);
+}
+
+
+/* new more physum  */
+#box{
+    height: 200px;
+    width: 200px;
+    border-radius: 59px;
+border-radius: 78px;
+background: #e0e0e0;
+box-shadow:  14px 14px 1px #acacac,
+             -14px -14px 1px #ffffff;
+}
+
+#box1{
+    background-color: salmon;
+    color: #fff;
+    padding: 10px;
+    resize: both;
+    overflow: auto;
+    max-height: 200px;
+}
+
